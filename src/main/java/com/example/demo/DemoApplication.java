@@ -8,11 +8,9 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 public class DemoApplication {
 
-
-//test
 	@GetMapping("/")
 	public String home() {
-		return "Spring is here!";
+		return "Test One of many!";
 	}
 
 	public static void main(String[] args) {
